@@ -268,6 +268,7 @@ ORDER BY sor_entity_name, sor_entity_attribute_label;
 ---
 
 ## Notes
+Moved dev to ChatGPT for development and Ryan enterprise github
 
 - **Confidence columns** (`rdg_data_classification_confidence`, `rdg_data_sensitivity_confidence`, `rdg_contains_pii_confidence`): Query 7 assumes values of `Low`, `Medium`, or `High`. If your data uses a different scale (e.g. numeric 0–1), update the `WHERE` clause accordingly.
 - **`rdg_is_computed`**: Not included in the dashboard queries above but available for a future widget showing how many fields are formula/computed vs raw source fields.
